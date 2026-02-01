@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Abdullah!</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Confetti Library -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+
+<body>
+
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <main class="glass-container">
+        <header>
+            <div class="badge">🎉 Celebration Time</div>
+        </header>
+
+        <div class="content">
+            <h1 class="title">Happy Birthday <span class="gradient-text">Abdullah!</span></h1>
+            <p class="subtitle">Another year older, but are you wiser? 🤔 <br> Anyway, here is a massive gift for you.
+                You just have to click the button to claim it!</p>
+
+            <div class="button-group">
+                <button id="giftBtn" class="btn btn-primary">🎁 Claim $1,000,000 Gift</button>
+                <button id="wishBtn" class="btn btn-secondary">Just wish HBD 🎂</button>
+            </div>
+        </div>
+
+        <footer>
+            <div class="divider"></div>
+            <p>Birthday wishes by <strong class="highlight-name">Ali Sufian</strong></p>
+            <p class="credits">Built with ❤️ specially for Abdullah Bhai</p>
+        </footer>
+    </main>
+
+    <div id="modal" class="modal hidden">
+        <div class="modal-content">
+            <h2>🎉 Okay, you got me!</h2>
+            <p>I don't actually have a million dollars... but you have my friendship which is priceless! (right? 😅)</p>
+            <p><strong>Happy Birthday Brother! Have a blast!</strong></p>
+            <button id="closeModal" class="btn btn-secondary">Thanks!</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
